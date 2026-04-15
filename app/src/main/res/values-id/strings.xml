@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Spendly</string>
+    <string name="balance_label">Saldo</string>
+    <string name="label_hint">Keterangan (cth. Makan siang)</string>
+    <string name="amount_hint">Jumlah</string>
+    <string name="btn_income">+ Pemasukan</string>
+    <string name="btn_expense">− Pengeluaran</string>
+    <string name="default_income">Pemasukan</string>
+    <string name="default_expense">Pengeluaran</string>
+    <string name="enter_amount">Masukkan jumlah</string>
+    <string name="save_failed">Gagal menyimpan</string>
+    <string name="no_entries">Belum ada transaksi.</string>
+    <string name="ad_label">Iklan</string>
+    <string name="privacy_title">Kebijakan Privasi</string>
+    <string name="privacy_body">Spendly menyimpan seluruh catatan kamu secara lokal di perangkat — tidak ada data yang dikirim ke server.
+\n\nAplikasi ini menampilkan iklan dari Google AdMob. Google dan mitra iklannya dapat mengumpulkan data anonim untuk personalisasi iklan sesuai kebijakan mereka.
+\n\nKebijakan Privasi Google: https://policies.google.com/privacy
+\n\nKontak: crowja@live.com</string>
+</resources>
