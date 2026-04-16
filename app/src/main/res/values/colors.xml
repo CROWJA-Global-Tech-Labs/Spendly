@@ -1,0 +1,16 @@
+<resources>
+    <color name="brand_primary">#D97706</color>
+    <color name="brand_primary_dark">#92400E</color>
+    <color name="brand_accent">#F59E0B</color>
+    <color name="brand_surface">#FFFBEB</color>
+    <color name="ic_launcher_background">#92400E</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="divider">#E2E8F0</color>
+    <color name="income_green">#10B981</color>
+    <color name="expense_red">#EF4444</color>
+    <color name="chip_bg">#FEF3C7</color>
+    <color name="chip_selected">#F59E0B</color>
+    <color name="ad_bg">#F1F5F9</color>
+    <color name="ad_label">#94A3B8</color>
+</resources>
